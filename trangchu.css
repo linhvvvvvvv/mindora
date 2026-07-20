@@ -1,0 +1,508 @@
+
+@font-face {
+    font-family: "RoadRage";
+    src: url("font/RoadRage.ttf") format("truetype");
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+
+    font-family: "RoadRage", sans-serif;
+
+    background: #D6F9FF;
+
+    overflow-x: hidden;
+}
+
+a{
+
+    text-decoration: none;
+
+    color: inherit;
+}
+
+img{
+
+    display: block;
+
+    user-select: none;
+
+    -webkit-user-drag: none;
+}
+
+button{
+
+    border: none;
+
+    background: transparent;
+
+    cursor: pointer;
+}
+
+header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:90px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 60px;
+
+    background: #ffffff;
+
+    z-index:999;
+}
+.logo a{
+
+    display: flex;
+
+    align-items: center;
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+}
+
+.logo a{
+
+    display:flex;
+
+    align-items:center;
+}
+
+nav{
+
+    display:flex;
+
+    align-items:center;
+
+    height:100%;
+}
+
+nav a{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    height:100%;
+    
+    color: #FFCF33;
+
+    font-family: RoadRage;
+    font-size: 39px;
+}
+
+nav a:hover{
+
+    background: #FFE680;
+
+    color: #8C5A00;
+}
+
+
+nav a:active{
+
+    background: #F4CF56;
+}
+.obaitest {
+    width: 190px;
+}
+.ovuon {
+    width: 300px;
+}
+.olienhe{
+    width : 190px;
+}
+.odangnhap{
+    width: 200px;
+}
+
+.khugele{
+
+    position: relative;
+
+    width: 100%;
+
+    height: 850px;
+}
+
+.backg{
+
+    position:absolute;
+
+    left:50%;
+
+    top: 560px;
+
+    transform:translateX(-50%);
+
+    width:100%;
+
+    z-index:-2;
+}
+.maybentrai{
+
+    position: absolute;
+
+    width: 480px;
+
+    top: 300px;
+
+    left: 0px;
+
+     z-index:-2;
+}
+
+.maybenphai{
+
+    position: absolute;
+
+    width: 370px;
+
+    top: 140px;
+
+    right: 0px;
+    
+    z-index:-2;
+}
+
+.title{
+
+    position: absolute;
+
+    width: 1000px;
+
+    top: 200px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+}
+
+
+.biengo{
+
+    position: absolute;
+
+    width: 790px;
+
+    top: 390px;
+
+    left: 50%;
+
+    z-index: -1;
+
+    transform: translateX(-50%);
+}
+
+
+.batdautrochoi{
+
+    position: absolute;
+
+    top: 680px;
+
+    left: 50%;
+
+
+    transform: translateX(-50%);
+
+    transition: 0.3s;
+}
+
+.batdautrochoi:hover img{
+    transform: scale(1.05);
+}
+
+
+
+.batdautrochoi:hover img{
+    transform: scale(1.05);
+}
+
+.intro{
+
+    width:100%;
+
+    height:100px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding-top:120px;
+    font-family: RoadRange ;
+
+}
+
+
+
+.intro h2{
+
+    font-family:"RoadRage";
+
+    font-size:65px;
+
+    color:#8ABC00;
+     font-weight: 20;
+
+    margin-bottom:10px;
+
+    letter-spacing:0.5px;
+
+}
+
+
+
+.intro p{
+
+    width:900px;
+
+    font-family:"RoadRage";
+
+    font-size:39px;
+
+    line-height:1.6;
+
+    color:#8ABC00;
+
+}
+
+.babia{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:120px;
+
+    padding:80px 40px 150px;
+
+
+}
+
+
+
+.thego{
+
+    position:relative;
+
+    width:380px;
+
+    height:330px;
+    
+    top : 68px;
+
+    flex-shrink:0;
+
+}
+
+
+
+.thego img{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:contain;
+
+    left:0;
+
+    top:0;
+
+    z-index:1;
+
+}
+
+
+
+.noidung{
+
+    position:absolute;
+
+    top:-3px;
+
+    left:55px;
+
+    width:270px;
+
+    text-align:center;
+
+    z-index:2;
+
+}
+
+
+
+.noidung h3{
+
+    font-family:"RoadRage";
+
+    font-size:46px;
+
+    line-height:2;
+
+    color:#FFFFFF;
+
+    font-weight: 10;
+
+    margin-bottom:6px;
+
+}
+
+
+
+.noidung p{
+
+    font-family:"RoadRage";
+
+    font-size:33px;
+
+    line-height:1.45;
+
+    color:#FFF6BE;
+
+}
+footer{
+
+    width:100%;
+
+    background:#A96B32;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    padding:70px 39px 70px;
+
+    color:white;
+
+}
+.footer{
+
+    width:680px;
+
+}
+
+.footer img{
+
+    width:480px;
+
+    margin-bottom:12px;
+
+}
+
+.footer p{
+
+    font-family:"RoadRage";
+
+    font-size:28px;
+
+    line-height:1.6;
+
+    font-weight: 20;
+
+    color:#FFF4D6;
+
+}
+.nguonthamkhao,
+.hotronguoidung{
+
+    width:260px;
+
+}
+
+footer h4{
+
+    font-family:"RoadRage";
+
+    font-size:42px;
+
+    color:#FFE680;
+
+     font-weight: 20;
+
+    margin-bottom:20px;
+
+}
+
+.nguonthamkhao p,
+.hotronguoidung p{
+
+    font-family:"RoadRage";
+
+    font-size:28px;
+
+    line-height:1.8;
+
+     font-weight: 12;
+
+    color:white;
+
+}
+.banquyen{
+
+    width:100%;
+
+    height:68px;
+
+    background:#8C5A00;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 20px;
+
+    font-family:"RoadRage";
+
+    font-size:30px;
+     font-weight: 12;
+
+    color: #FFFFFF;
+
+}

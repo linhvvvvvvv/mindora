@@ -1,0 +1,512 @@
+@font-face {
+    font-family: "RoadRage";
+    src: url("font/RoadRage.ttf") format("truetype");
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+    height: 100%
+}
+
+body{
+
+    font-family:"RoadRage",sans-serif;
+
+    background:#D6F9FF;
+
+    overflow:hidden;
+
+    height: 90px;
+    
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+img{
+    display:block;
+    user-select:none;
+    -webkit-user-drag:none;
+}
+
+button{
+    border:none;
+    background:transparent;
+    cursor:pointer;
+}
+
+header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:90px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 60px;
+
+    background:#fff;
+
+    z-index:999;
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+}
+
+.logo a{
+
+    display:flex;
+
+    align-items:center;
+}
+
+nav{
+
+    display:flex;
+
+    align-items:center;
+
+    height:100%;
+}
+
+nav a{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    height:100%;
+
+    font-size:39px;
+
+    color:#FFCF33;
+}
+
+nav a:hover{
+
+    background:#FFE680;
+
+    color:#8C5A00;
+}
+
+nav a:active{
+
+    background:#F4CF56;
+}
+
+.obaitest{
+    width:190px;
+}
+
+.ovuon{
+    width:300px;
+}
+
+.olienhe{
+    width:190px;
+}
+
+.odangnhap{
+    width:200px;
+}
+
+.khugele{
+
+    position:relative;
+
+    width:100%;
+
+    height:180px;
+
+    z-index:0;
+}
+
+.backg{
+ position:absolute;
+
+    width:100%;
+
+    height:1430px;
+
+    left:50%;
+
+    top:390px;
+
+    transform:translateX(-50%);
+
+    z-index:-2;
+}
+
+.maybentrai{
+
+    position:absolute;
+
+    width:430px;
+
+    top:150px;
+
+    left:0;
+
+    z-index:-2;
+}
+
+.maybenphai{
+
+    position:absolute;
+
+    width:330px;
+
+    top:80px;
+
+    right:0;
+
+    z-index:-2;
+}
+
+.hero{
+
+    text-align: center;
+
+      transform: translateY(68px);
+
+}
+
+.hero h1{
+
+
+    font-size: 72px;
+
+    color: #D09D68;
+
+    font-weight: normal;
+}
+.cauhoi{
+
+   position: relative;
+
+    width: 1200px;
+
+    margin: -86px auto 120px;
+}
+
+.banngtest{
+  position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    z-index: -1;
+}
+
+.noidung{
+
+    position: absolute;
+
+    top: 95px;
+
+    left: 75px;
+
+    right: 75px;
+
+    bottom: 70px;
+
+     z-index: -1;
+}
+
+.progress{
+
+    width:5%;
+
+    height:100%;
+
+    background:#FFCF33;
+
+    border-radius:999px;
+}
+
+.thongtin-test{
+
+    display:flex;
+
+    align-items:end;
+
+    gap:0px;
+
+    margin-left:79px;
+
+    margin-top:39px;
+    
+
+}
+
+
+.tentest{
+
+     height:48px;
+
+    width:120px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#F2A557;
+
+    border-radius:12px 12px 0 0;
+
+    font-size:32px;
+
+    color:white;
+
+}
+
+.cauhoiso{
+
+    width: 139px;
+
+    height: 42px;
+
+    margin: 12px 0px auto 2px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: #FEBC78;
+
+    border-radius: 12px 12px 0px 0px;
+
+    font-family: "RoadRage";
+
+    font-size: 32px;
+
+    color: #FFFFFF;
+
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+.question-box{
+
+    width: 87%;
+
+    min-height: 140px;
+
+    margin: 0px 0px 30px 79px;
+
+    padding: 30px 40px;
+
+    background: #FFF8EC;
+
+    border-radius: 0px 12px 12px 12px;
+
+    display: flex;
+
+    justify-content: left;
+
+    overflow: auto;
+}
+
+.question{
+
+    font-size:42px;
+
+    line-height:1.2;
+
+    text-align:left;
+    margin-left: 6px;;
+
+    color:#875927;
+
+    font-weight:normal;
+}
+
+.answers{
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin-top: -12px;
+
+    gap:12px;
+
+      display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+    z-index:10;
+    
+}
+
+.answer{
+
+    width:86%;
+
+    height:68px;
+
+    background:#F2A557;
+
+    border-radius:12px 12px 12px 12px;
+
+    font-family:"RoadRage";
+
+    font-size:39px;
+
+    color:#6B4B1A;
+
+    transition:0.05s;
+}
+
+.answer:hover{
+
+    background:#FFF3C4;
+
+    transform:translateY(12px);
+}
+
+.answer.selected{
+
+    background:#FFE680;
+
+    color:#8C5A00;
+}
+
+.traloituluan{
+
+     position:absolute;
+
+    top:390px;
+
+    left:7%;
+
+    width:86%;
+
+    height:120px;
+
+    background:#F2A557;
+
+    border-radius:12px;
+
+    display:none;
+
+    align-items:center;
+
+    justify-content:center;
+
+    z-index:20;
+
+}
+
+.traloituluan input{
+
+      width:100%;
+
+    height:100%;
+
+    background:transparent;
+
+    border:none;
+
+    outline:none;
+
+    padding:0;
+
+    margin:0;
+
+    font-family:"RoadRage";
+
+    font-size:39px;
+
+    color:#6B4B1A;
+
+    text-align:center;
+
+
+}
+
+.dachon{
+    margin-top:6px;
+    margin-right:86px;
+
+    text-align:right;
+
+    font-size:28px;
+
+    color:#6B4B1A;
+}
+
+.annut{
+ width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-top:0px;
+     position:relative;
+}
+
+.next,
+.finish{
+ position:absolute;
+       transform:translateX(460px);
+}
+
+.back{
+     transform:translateX(-456px);
+}
+
+.finish{
+
+    display:none;
+}
+
+.back img,
+.next img,
+.finish img{
+
+    height:48px;
+
+    transition:.2s;
+}
+
+.back:hover img,
+.next:hover img,
+.finish:hover img{
+
+    transform:scale(1.05);
+}
